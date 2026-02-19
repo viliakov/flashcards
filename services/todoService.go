@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"strings"
 
-	"prj/db"
-	"prj/models"
+	"flashcards/db"
+	"flashcards/models"
 )
 
 type TodoService struct {

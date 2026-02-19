@@ -5,10 +5,10 @@ import (
 	"log"
 	"net/http"
 
-	"prj/config"
-	"prj/db"
-	"prj/handlers"
-	"prj/services"
+	"flashcards/config"
+	"flashcards/db"
+	"flashcards/handlers"
+	"flashcards/services"
 
 	"github.com/gorilla/mux"
 )
